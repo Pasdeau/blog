@@ -162,8 +162,28 @@ comments: false
 
 <div class="topic-category-section">
 <h2 class="topic-category-header" id="embedded">
-<a href="#embedded" class="topic-category-link"><i class="fa fa-microchip"></i> Embedded Systems <span class="badge">5</span></a>
+<a href="#embedded" class="topic-category-link"><i class="fa fa-microchip"></i> Embedded Systems <span class="badge">7</span></a>
 </h2>
+<div class="topic-series-header" id="embedded-fpga"><a class="topic-series-link" href="#embedded-fpga">FPGA &amp; Digital Logic</a></div>
+<ul class="topic-post-list">
+<li class="topic-post-item">
+<div class="topic-post-main">
+<span class="topic-post-date">2026-12-31</span>
+<a class="topic-post-title" href="/2026/12/31/embedded/deeds_quartus_de10lite_guide/">Deeds-DcS + Quartus Prime 25.1 + DE10-Lite: End-to-End Lab Guide</a>
+</div>
+<div class="topic-post-task"><strong>Validating the full FPGA teaching toolchain on real hardware:</strong> Walks through Deeds-DcS schematic simulation, Quartus compilation pitfalls, and driverless DE10-Lite flashing via macOS openFPGALoader.</div>
+<span class="topic-post-tags"><a class="topic-tag-pill" href="/tags/FPGA/">#FPGA</a><a class="topic-tag-pill" href="/tags/Quartus/">#Quartus</a><a class="topic-tag-pill" href="/tags/DE10-Lite/">#DE10-Lite</a></span>
+</li>
+<li class="topic-post-item">
+<div class="topic-post-main">
+<span class="topic-post-date">2026-12-30</span>
+<a class="topic-post-title" href="/2026/12/30/embedded/arm_mac_quartus_deeds_setup/">Installing Deeds and Quartus Prime 25.1 on Apple Silicon Mac (Parallels VM)</a>
+</div>
+<div class="topic-post-task"><strong>Quartus online installer crashes silently under Windows 11 ARM64:</strong> Diagnoses the qinst.exe heap corruption bug in Event Viewer and sets up offline Individual Files installation with driverless macOS flashing.</div>
+<span class="topic-post-tags"><a class="topic-tag-pill" href="/tags/FPGA/">#FPGA</a><a class="topic-tag-pill" href="/tags/Quartus/">#Quartus</a><a class="topic-tag-pill" href="/tags/DE10-Lite/">#DE10-Lite</a></span>
+</li>
+</ul>
+
 <div class="topic-series-header" id="embedded-nordic"><a class="topic-series-link" href="#embedded-nordic">Nordic Wireless Development</a></div>
 <ul class="topic-post-list">
 <li class="topic-post-item">
