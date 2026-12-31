@@ -1,5 +1,5 @@
 ---
-title: Received Two IEEE Best Student Paper Awards
+title: "Two IEEE Paper Awards at BioSMART 2025 & NEWCAS 2025"
 date: 2025-07-12
 comments: true
 lang: en
@@ -9,7 +9,7 @@ categories:
   - Life & Activities
 tags:
   - PhD Life
-description: Sharing the experience of winning Best Student Paper Awards at two IEEE conferences.
+description: Best Student Paper Award at the 6th IEEE BioSMART 2025 and First Prize in the 23rd IEEE NEWCAS 2025 Young Professional Paper competition in Paris.
 ---
 
 I am delighted to share some good news: I have received Best Student Paper Awards at two IEEE conferences!

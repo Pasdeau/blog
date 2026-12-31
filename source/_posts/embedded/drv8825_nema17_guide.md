@@ -1,5 +1,5 @@
 ---
-title: "Arduino UNO + DRV8825: NEMA 17 Motor Control"
+title: "Arduino UNO + DRV8825: NEMA 17 Stepper Motor Control Guide"
 date: 2026-07-25 18:30:00
 published: true
 comments: true

@@ -1,5 +1,5 @@
 ---
-title: AMD LeRobot Challenge Development Guide
+title: "AMD LeRobot SO-101 Robot Arm Setup, Calibration & Teleoperation Guide"
 date: 2025-12-12
 comments: true
 lang: en
@@ -9,7 +9,7 @@ categories:
   - Embedded Systems
 tags:
   - Robotics
-description: A comprehensive development guide for the AMD LeRobot Challenge, covering environment setup, robot calibration, teleoperation, dataset recording, and hardware maintenance.
+description: "Complete AMD LeRobot SO-101 robotic arm workflow: installation, leader-follower calibration, teleoperation, dataset recording, and motor maintenance."
 ---
 
 This document records the complete workflow for robot development using the AMD LeRobot platform, prepared for the [AMD Robotics Hackathon](https://amdroboticshackathon.datamonsters.com). It covers everything from environment setup, dual-arm robot (Leader-Follower) calibration, and teleoperation configuration, to dataset recording and uploading. I also document my experience with hardware maintenance, specifically replacing damaged motors.

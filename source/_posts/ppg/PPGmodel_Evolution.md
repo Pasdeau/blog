@@ -1,5 +1,5 @@
 ---
-title: "PPG Signal Analysis: Time-Frequency & Attention"
+title: "PPG Pulse Segmentation with CWT Time-Frequency Scalograms & SE-Attention"
 date: 2025-12-24
 comments: true
 lang: en

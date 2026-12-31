@@ -6,14 +6,14 @@
 title: Wenzheng's Blog
 subtitle: Words are cheap, but code is noble.
 description: Final-year PhD candidate at the LIP6 Laboratory, Sorbonne University, advised by Prof. Sylvain Feruglio, focusing on embedded systems applied to photoplethysmography and near-infrared spectroscopy.
-keywords: Blog, tech, programming
+keywords: Embedded Systems, Biomedical Optics, FPGA, PPG, NIRS, EMG, Quartus, DE10-Lite, nRF5340, MOP-MCML
 author: Wenzheng Wang
 language: en
 timezone: ''
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://wenzheng.eu/
+url: https://www.wenzheng.eu/
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -126,3 +126,8 @@ search:
   field: post
   content: true
   format: html
+
+# Sitemap
+sitemap:
+  path: sitemap.xml
+  rel: true

@@ -1,5 +1,5 @@
 ---
-title: "EMG Gesture Recognition: Intra-Baseline"
+title: "Surface EMG Gesture Recognition: Intra-Day TCN Baseline"
 date: 2025-12-25
 comments: true
 lang: en

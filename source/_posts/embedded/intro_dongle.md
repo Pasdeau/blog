@@ -1,5 +1,5 @@
 ---
-title: "nRF52840 Dongle Firmware Quick Start"
+title: "nRF52840 Dongle Quick Start: Build & Flash Zephyr Firmware via USB DFU (macOS)"
 date: 2025-10-22
 comments: true
 lang: en

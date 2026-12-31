@@ -1,5 +1,5 @@
 ---
-title: "Installing Deeds and Quartus Prime 25.1 on Apple Silicon Mac (Parallels VM)"
+title: "Installing Deeds & Quartus Prime 25.1 on Apple Silicon Mac (Fix qinst.exe 0xc0000374 Crash)"
 date: 2026-12-30 22:00:00
 published: true
 comments: true
@@ -12,7 +12,7 @@ tags:
   - FPGA
   - Quartus
   - DE10-Lite
-description: Troubleshooting the silent crash of Altera's qinst.exe installer under Windows 11 ARM64 on Apple Silicon Mac, and setting up Deeds, Quartus Prime Lite 25.1, and driverless macOS flashing via openFPGALoader.
+description: Fix Altera's qinst.exe (0xc0000374) crash on Windows 11 ARM64 Parallels VM and install Deeds and Quartus Prime Lite 25.1 on Apple Silicon Mac.
 ---
 
 For digital logic teaching and embedded hardware labs, **Deeds** (a schematic-level digital circuit simulator) and **Quartus Prime** paired with the **Terasic DE10-Lite (MAX 10)** board form a compact and practical workflow.
@@ -133,4 +133,4 @@ Setting up Quartus Prime 25.1 on an Apple Silicon Mac comes down to three practi
 2. **Bypass `qinst.exe`**: Download `QuartusLiteSetup` and the specific `.qdz` device archive from **Individual Files** instead of the online SFX installer.
 3. **Keep USB flashing on macOS**: Skip the x64 Windows USB-Blaster drivers, export an `.svf` file from Quartus Programmer, and program the DE10-Lite natively from macOS with `openFPGALoader`.
 
-In the follow-up tutorial, we put this entire toolchain to work on real hardware: [Deeds-DcS + Quartus Prime 25.1 + DE10-Lite: End-to-End Lab Guide](/2026/12/31/embedded/deeds_quartus_de10lite_guide/).
+In the follow-up tutorial, we put this entire toolchain to work on real hardware: [Deeds-DcS + Quartus Prime 25.1 + DE10-Lite Tutorial (macOS openFPGALoader Flashing)](/2026/12/31/embedded/deeds_quartus_de10lite_guide/).

@@ -1,5 +1,5 @@
 ---
-title: "PPG Signal Analysis: Dual-Stream Architecture"
+title: "Dual-Stream ResNet-UNet Architecture for PPG Classification & Pulse Localization"
 date: 2025-12-26
 comments: true
 lang: en

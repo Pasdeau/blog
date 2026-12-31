@@ -1,5 +1,5 @@
 ---
-title: "Phantom Validation of MOP-MCML"
+title: "Experimental Optical Phantom Validation of MOP-MCML Light Transport Simulations"
 date: 2025-11-23
 comments: true
 lang: en
@@ -11,7 +11,7 @@ tags:
   - IAD
   - Optical Simulation
   - MOP-MCML
-description: A systematic validation study using tissue-equivalent optical phantoms to establish a bidirectional verification framework between simulation and experimental measurements, featuring a novel normalization-based correction method.
+description: Validating MOP-MCML multilayer light transport simulations against calibrated solid silicone and liquid intralipid optical phantoms via IAD measurements.
 ---
 
 # 1. Introduction

@@ -1,5 +1,5 @@
 ---
-title: Getting Started with nRF5340 DK
+title: "Getting Started with nRF5340 DK (PCA10095): Zephyr & Dual-Core Setup"
 date: 2025-10-15
 comments: true
 lang: en
@@ -10,7 +10,7 @@ categories:
 tags:
   - nRF5340
   - BLE
-description: A comprehensive guide to configuring and configuring the nRF5340 DK (PCA10095) for local development, differentiating between the application and network cores.
+description: Complete guide to setting up the nRF5340 DK (PCA10095) with nRF Connect SDK and Zephyr, covering dual-core application and network domain basics.
 ---
 
 # Introduction to the nRF5340 DK

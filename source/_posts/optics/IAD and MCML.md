@@ -1,5 +1,5 @@
 ---
-title: Introduction to Inverse Adding-Doubling (IAD)
+title: "Inverse Adding-Doubling (IAD): Extracting Tissue Optical Properties & MCML Validation"
 date: 2025-08-23
 comments: true
 lang: en
@@ -10,7 +10,7 @@ categories:
 tags:
   - IAD
   - Optical Simulation
-description: A comprehensive guide to the Inverse Adding-Doubling (IAD) method for deducing intrinsic optical parameters from reflectance and transmittance measurements, including validation against MOP-MCML simulations.
+description: Guide to the Inverse Adding-Doubling (IAD) method for deriving tissue absorption and scattering from integrating sphere data, validated against MOP-MCML.
 ---
 
 # 1. Introduction to IAD

@@ -1,5 +1,5 @@
 ---
-title: "MOP-MCML: A User Guide and Technical Introduction"
+title: "MOP-MCML: Mean Optical Path Monte Carlo Simulator for Multilayer Tissue"
 date: 2025-09-09
 comments: true
 lang: en
@@ -10,7 +10,7 @@ categories:
 tags:
   - MOP-MCML
   - Optical Simulation
-description: A practical, theory-grounded guide to the MOP-MCML simulator for modeling photon transport in layered biological tissues, featuring Mean Optical Path (MOP) analysis and enhanced visualization.
+description: Technical guide to MOP-MCML, a Monte Carlo photon transport simulator for multilayer biological tissues with detected Mean Optical Path (MOP) analysis.
 ---
 
 This manual provides a comprehensive guide for researchers modeling light propagation in biological tissues. Building upon the foundational physical models of standard MCML, the **MOP-MCML** framework extends capabilities to quantify the **Mean Optical Path (MOP)** traversed by photons from emission to detection. This document details the underlying principles, new features, input/output specifications, visualization tools, and a complete end-to-end workflow with validation examples.

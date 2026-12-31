@@ -1,5 +1,5 @@
 ---
-title: "PPG Signal Generation: From MATLAB to Python"
+title: "Synthetic PPG Signal Generation: Migrating from MATLAB to Python/NumPy"
 date: 2025-12-21
 comments: true
 lang: en

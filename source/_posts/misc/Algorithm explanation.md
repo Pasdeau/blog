@@ -1,5 +1,5 @@
 ---
-title: ECG and PPG Signal Simulation in MATLAB
+title: "Synthetic ECG and PPG Signal Simulation with Noise Artifacts in MATLAB"
 date: 2025-07-15
 comments: true
 lang: en
@@ -10,7 +10,7 @@ categories:
 tags:
   - PPG
   - ECG
-description: A MATLAB-based framework for generating customizable ECG and PPG signals with realistic noise artifacts, designed to train and validate signal classification algorithms.
+description: MATLAB framework for simulating customizable multi-channel ECG and PPG waveforms with realistic baseline wander and motion artifacts for ML validation.
 ---
 
 This post introduces a MATLAB-based simulation tool designed to generate synthetic Electrocardiogram (ECG) and Photoplethysmogram (PPG) signals. The primary objective is to create labeled datasets with controlled noise characteristics, which are essential for training and robustly validating signal classification algorithms.

@@ -1,5 +1,5 @@
 ---
-title: 用 Hexo 搭建个人博客
+title: "用 Hexo + GitHub + Vercel 从零搭建个人学术博客完整教程"
 date: 2026-03-29
 comments: true
 lang: zh

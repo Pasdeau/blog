@@ -1,5 +1,5 @@
 ---
-title: "Solving nRF5340 BLE Failure After Erase"
+title: "Fix nRF5340 DK BLE Not Advertising After Recover or Erase All (Missing hci_rpmsg)"
 date: 2026-01-24
 comments: true
 lang: en
@@ -10,7 +10,7 @@ categories:
 tags:
   - nRF5340
   - BLE
-description: An in-depth analysis of why BLE fails on the nRF5340 DK after a "Recover" or "Erase All" operation, along with engineering-grade solutions using VS Code and the command line.
+description: Why BLE stops advertising on nRF5340 DK after Recover or Erase All, and how to re-flash the Network Core hci_rpmsg firmware via VS Code or west CLI.
 ---
 
 # 1. Background

@@ -1,5 +1,5 @@
 ---
-title: "EMG Gesture Recognition: Robustness Research"
+title: "Cross-Day EMG Gesture Recognition: Causal Filtering & Electrode Shift Robustness"
 date: 2025-12-26
 comments: true
 lang: en
@@ -9,7 +9,7 @@ categories:
   - Biosignal Processing
 tags:
   - EMG
-description: Proposing Causal Filtering and Spatial Rotation Augmentation strategies to address non-stationarity caused by electrode shift, significantly improving Cross-Day accuracy.
+description: Mitigating electrode-shift degradation in cross-day surface EMG gesture recognition using causal filtering and spatial rotation augmentation.
 ---
 
 # Electrode Shift and Non-stationarity Challenges

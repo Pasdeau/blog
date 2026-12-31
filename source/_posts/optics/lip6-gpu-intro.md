@@ -1,5 +1,5 @@
 ---
-title: LIP6 GPU Cluster User Guide
+title: "LIP6 GPU Cluster User Guide: SSH Jump Host, Conda & Slurm Jobs"
 date: 2025-12-14
 comments: true
 lang: en

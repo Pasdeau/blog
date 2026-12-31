@@ -1,5 +1,5 @@
 ---
-title: Curated Physiological Datasets on PhysioNet
+title: "Curated PhysioNet Datasets for PPG, ECG, and Blood Pressure Research"
 date: 2025-06-29
 comments: true
 lang: en
@@ -10,7 +10,7 @@ categories:
 tags:
   - PPG
   - ECG
-description: An overview of openly accessible physiological signal repositories from PhysioNet, serving as essential resources for training advanced models and validating biomedical algorithms.
+description: Overview of open-access PhysioNet physiological signal databases for benchmarking cardiac, respiratory, PPG, ECG, and blood pressure algorithms.
 ---
 
 > **Access Note**: All datasets described below have been mirrored for easier access at the [LIP6 Nuage Repository](https://nuage.lip6.fr/index.php/s/9JYzo9A7rHkFHNZ).

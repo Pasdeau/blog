@@ -1,5 +1,5 @@
 ---
-title: "MOP-MCML GPU: 175x Faster 2D Simulation"
+title: "MOP-MCML GPU: 175x Faster CUDA Monte Carlo Photon Transport on NVIDIA A100"
 date: 2025-12-16
 comments: true
 lang: en
@@ -11,7 +11,7 @@ tags:
   - MOP-MCML
   - CUDA
   - Optical Simulation
-description: A detailed introduction to the GPU-accelerated 2D version of MOP-MCML, achieving a 175x performance leap on NVIDIA A100 via CUDA, with batch parameter scanning, Python visualization, and full HPC cluster integration.
+description: GPU-accelerated 2D MOP-MCML photon transport simulator achieving 175x speedup on NVIDIA A100 via CUDA, with batch sweeps and Python visualization.
 ---
 
 ## Project Background

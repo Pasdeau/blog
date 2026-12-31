@@ -1,5 +1,5 @@
 ---
-title: Solving Low SNR in ENG Signals
+title: "Simulating Low-SNR Electroneurography (ENG) Signals with Physics-Driven Models"
 date: 2025-12-23
 comments: true
 lang: en
@@ -9,7 +9,7 @@ categories:
   - Biosignal Processing
 tags:
   - ENG
-description: Exploring a physics-driven Electroneurography (ENG) simulator using Gaussian Difference functions and Colored Noise models to address low SNR and labeling challenges in real neural data.
+description: Physics-driven electroneurography (ENG) simulator using Gaussian difference waveforms and colored noise to address extreme low-SNR neural recordings.
 ---
 
 # Why Simulate Neural Signals?

@@ -1,5 +1,5 @@
 ---
-title: 奶酪大盗保姆级教程
+title: "《奶酪大盗》桌游保姆级规则教程与 4–8 人局主持人语音配音"
 date: 2026-02-08
 comments: true
 lang: zh
@@ -9,7 +9,7 @@ categories:
   - Life & Activities
 tags:
   - Board Games
-description: 奶酪大盗桌游主持人配音，按 4–8 人局选择，可直接播放与下载。
+description: 《奶酪大盗》（Cheese Thief）4–8 人局完整规则速查、主持流程与全套主持人语音配音，支持在线播放与下载。
 ---
 
 这篇文章用于「奶酪大盗」桌游的**主持人配音**与**规则速查**：按人数选择即可播放开局；下方也整理了通用规则，方便现场快速对照。
