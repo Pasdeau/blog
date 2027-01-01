@@ -1,5 +1,5 @@
 ---
-title: "PhD Research Portrait Interview at LIP6 Laboratory (Sorbonne University)"
+title: "PhD Research Portrait at LIP6 Laboratory"
 date: 2025-10-10
 comments: true
 lang: en

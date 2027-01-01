@@ -1,5 +1,5 @@
 ---
-title: "Synthetic PPG Signal Generation: Migrating from MATLAB to Python/NumPy"
+title: "Synthetic PPG Generation: Migrating from MATLAB to Python"
 date: 2025-12-21
 comments: true
 lang: en
@@ -14,7 +14,7 @@ description: A detailed account of migrating core PPG signal generation logic fr
 
 # Introduction
 
-In our previous article, [ECG and PPG Signal Simulation in MATLAB](/2025/07/15/misc/Algorithm%20explanation/), we introduced a Photoplethysmography (PPG) simulator based on MATLAB. MATLAB's authority in signal processing is undeniable, and its rich toolbox benefited us greatly during the algorithm verification phase. However, as our research deepened—particularly when we introduced deep learning models for waveform classification and noise robustness studies—MATLAB's limitations became apparent. It severely bottlenecked our data generation speed, prompting us to migrate the core generation logic entirely to Python.
+In our previous article, [Synthetic ECG and PPG Simulation in MATLAB](/2025/07/15/misc/Algorithm%20explanation/), we introduced a Photoplethysmography (PPG) simulator based on MATLAB. MATLAB's authority in signal processing is undeniable, and its rich toolbox benefited us greatly during the algorithm verification phase. However, as our research deepened—particularly when we introduced deep learning models for waveform classification and noise robustness studies—MATLAB's limitations became apparent. It severely bottlenecked our data generation speed, prompting us to migrate the core generation logic entirely to Python.
 
 This article shares the process of this migration and the key considerations behind it.
 

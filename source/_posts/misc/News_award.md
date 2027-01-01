@@ -1,5 +1,5 @@
 ---
-title: "Two IEEE Paper Awards at BioSMART 2025 & NEWCAS 2025"
+title: "Two IEEE Paper Awards at BioSMART and NEWCAS 2025"
 date: 2025-07-12
 comments: true
 lang: en

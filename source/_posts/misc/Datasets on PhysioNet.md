@@ -1,5 +1,5 @@
 ---
-title: "Curated PhysioNet Datasets for PPG, ECG, and Blood Pressure Research"
+title: "Curated PhysioNet Wearable and Biosignal Datasets"
 date: 2025-06-29
 comments: true
 lang: en
@@ -10,7 +10,7 @@ categories:
 tags:
   - PPG
   - ECG
-description: Overview of open-access PhysioNet physiological signal databases for benchmarking cardiac, respiratory, PPG, ECG, and blood pressure algorithms.
+description: "Overview of seven open-access PhysioNet datasets covering ECG, PPG, fNIRS, EEG, EDA, accelerometry, and wearable heart-rate monitoring."
 ---
 
 > **Access Note**: All datasets described below have been mirrored for easier access at the [LIP6 Nuage Repository](https://nuage.lip6.fr/index.php/s/9JYzo9A7rHkFHNZ).

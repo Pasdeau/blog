@@ -1,5 +1,5 @@
 ---
-title: "PPG Pulse Segmentation with CWT Time-Frequency Scalograms & SE-Attention"
+title: "PPG Artifact Segmentation with CWT and SE-Attention"
 date: 2025-12-24
 comments: true
 lang: en
@@ -9,7 +9,7 @@ categories:
   - Biosignal Processing
 tags:
   - PPG
-description: How introducing Continuous Wavelet Transform (CWT) and SE-Attention bridged the gap between time-domain limitations and robust noise segmentation.
+description: "Using Continuous Wavelet Transform (CWT) scalograms and SE-Attention to improve motion-artifact segmentation in PPG deep learning models."
 ---
 
 # Limitations of 1D Signals
@@ -31,7 +31,7 @@ The brilliance of this design is that it enables the network to **see both time 
 
 # SE-Attention Mechanism
 
-Although the V3 series introduced CWT, we still faced performance fluctuations in multi-talk learning. To make the network smarter about focusing on important features, we introduced the **Squeeze-and-Excitation (SE) Attention Mechanism** in V3.1.
+Although the V3 series introduced CWT, we still faced performance fluctuations in multi-task learning. To make the network smarter about focusing on important features, we introduced the **Squeeze-and-Excitation (SE) Attention Mechanism** in V3.1.
 
 The core idea of the SE module is **"Feature Recalibration"**. Not all 34 channels are equally important:
 *   When judging arrhythmia, the network might need to focus more on wavelet scale channels representing the fundamental heart rate.

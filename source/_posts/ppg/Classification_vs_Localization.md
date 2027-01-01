@@ -1,5 +1,5 @@
 ---
-title: "Deep Learning for PPG: Classification vs. Pulse Boundary Localization Conflict"
+title: "PPG Deep Learning: Classification vs. Artifact Localization"
 date: 2025-12-22
 comments: true
 lang: en
@@ -9,7 +9,7 @@ categories:
   - Biosignal Processing
 tags:
   - PPG
-description: Exploring the architectural conflict between classification (translation invariance) and localization (translation equivariance) in PPG signal analysis.
+description: "Exploring the architectural conflict between arrhythmia classification (translation invariance) and motion-artifact localization (equivariance) in PPG."
 ---
 
 # The Problem

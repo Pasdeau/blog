@@ -1,5 +1,5 @@
 ---
-title: "Simulating Low-SNR Electroneurography (ENG) Signals with Physics-Driven Models"
+title: "Physics-Driven Simulation of Low-SNR ENG Neural Signals"
 date: 2025-12-23
 comments: true
 lang: en

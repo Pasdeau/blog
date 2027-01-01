@@ -1,5 +1,5 @@
 ---
-title: "Getting Started with nRF5340 DK (PCA10095): Zephyr & Dual-Core Setup"
+title: "Getting Started with nRF5340 DK and Zephyr"
 date: 2025-10-15
 comments: true
 lang: en
@@ -50,7 +50,7 @@ To get started, ensure you have the following hardware and software stack:
 The VS Code extension provides the most streamlined workflow.
 
 1.  **Setup Toolchain**:
-    *   Open the **nRF Connect**  sidebar.
+    *   Open the **nRF Connect** sidebar.
     *   Navigate to **Toolchains / SDK management**.
     *   Follow the prompts to install the recommended **nRF Connect SDK (NCS)** version and toolchain.
 

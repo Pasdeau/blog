@@ -1,5 +1,5 @@
 ---
-title: "MOP-MCML GPU: 175x Faster CUDA Monte Carlo Photon Transport on NVIDIA A100"
+title: "MOP-MCML GPU: 175x Faster CUDA Photon Simulation"
 date: 2025-12-16
 comments: true
 lang: en

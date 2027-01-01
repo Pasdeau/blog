@@ -1,5 +1,5 @@
 ---
-title: "Fix nRF5340 DK BLE Not Advertising After Recover or Erase All (Missing hci_rpmsg)"
+title: "Fixing nRF5340 BLE Failure After Full Erase"
 date: 2026-01-24
 comments: true
 lang: en
@@ -83,7 +83,7 @@ west flash -d build_app --erase
 ```
 
 ## Alternative: Merged Flashing
-If you prefer a single Hex file that can "flash both cores at once," you need to configure a Multi-image build in CMake. However, this typically increases build time. for the debugging phase, the step-by-step flashing method described above is recommended.
+If you prefer a single Hex file that can "flash both cores at once," you need to configure a Multi-image build in CMake. However, this typically increases build time. For the debugging phase, the step-by-step flashing method described above is recommended.
 
 ---
 

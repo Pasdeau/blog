@@ -1,5 +1,5 @@
 ---
-title: "Cross-Subject EMG Gesture Recognition with Universal Models & Few-Shot Calibration"
+title: "Cross-Subject EMG Recognition with Few-Shot Calibration"
 date: 2025-12-28
 comments: true
 lang: en

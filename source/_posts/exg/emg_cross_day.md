@@ -1,5 +1,5 @@
 ---
-title: "Cross-Day EMG Gesture Recognition: Causal Filtering & Electrode Shift Robustness"
+title: "Cross-Day EMG Robustness with Causal Filtering and Rotation"
 date: 2025-12-26
 comments: true
 lang: en
@@ -38,7 +38,7 @@ During training, we apply random **Cyclic Shift** to the 16-channel input data.
 
 # Validation Results
 
-Combinining the TCN architecture, causal filtering, and rotation augmentation key strategies, performance on Session 3 (Cross-Day test set) recovered significantly:
+Combining the TCN architecture, causal filtering, and rotation augmentation, performance on Session 3 (Cross-Day test set) recovered significantly:
 
 *   **Baseline**: 82% (Significant degradation)
 *   **Ours (with Augmentation)**: **89.90%**

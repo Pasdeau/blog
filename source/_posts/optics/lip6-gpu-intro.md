@@ -1,5 +1,5 @@
 ---
-title: "LIP6 GPU Cluster User Guide: SSH Jump Host, Conda & Slurm Jobs"
+title: "LIP6 GPU Cluster Guide: SSH Access and Slurm Jobs"
 date: 2025-12-14
 comments: true
 lang: en
@@ -9,7 +9,7 @@ categories:
   - Tools & Workflows
 tags:
   - Slurm
-description: A comprehensive guide for LIP6 lab members on accessing and utilizing the GPU cluster, covering SSH connections, environment setup, and Slurm job submission.
+description: "Guide for LIP6 lab members on accessing the CPU and Convergence GPU clusters via SSH jump hosts, SSH keys, and Slurm interactive or batch jobs."
 ---
 
 This guide aims to provide new members of the LIP6 laboratory with a concise overview of how to connect to and utilize the lab's computing resources (CPU cluster and GPU cluster). Whether you are accessing from the internal network or an external network, this document covers the necessary configuration steps.

@@ -1,5 +1,5 @@
 ---
-title: "Dual-Stream ResNet-UNet Architecture for PPG Classification & Pulse Localization"
+title: "Dual-Stream ResNet-UNet for PPG Classification and Noise Segmentation"
 date: 2025-12-26
 comments: true
 lang: en
@@ -9,7 +9,7 @@ categories:
   - Biosignal Processing
 tags:
   - PPG
-description: The final V4.0 architecture solving the classification-localization conflict by completely decoupling the feature streams.
+description: "Decoupled dual-stream V4 architecture combining a 1D ResNet classifier and a CWT SE-UNet noise segmenter for interference-free PPG analysis."
 ---
 
 # Birth of the Dual-Stream

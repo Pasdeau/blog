@@ -1,5 +1,5 @@
 ---
-title: "Inverse Adding-Doubling (IAD): Extracting Tissue Optical Properties & MCML Validation"
+title: "Inverse Adding-Doubling and MOP-MCML Tissue Optics"
 date: 2025-08-23
 comments: true
 lang: en
@@ -16,7 +16,7 @@ description: Guide to the Inverse Adding-Doubling (IAD) method for deriving tiss
 # 1. Introduction to IAD
 
 ## Overview
-**Inverse Adding-Doubling (IAD)** is a powerful numerical technique used to determine the intrinsic optical properties of turbid sample—specifically the absorption coefficient ($\mu_a$), the reduced scattering coefficient ($\mu_s'$), and the anisotropy factor ($g$)—from macroscopic measurements of total reflection ($R$) and transmission ($T$). It iteratively solves the inverse problem by calling the **Adding-Doubling (AD)** forward model to predict $R$ and $T$ from candidate parameters until they match the experimental values within a specified tolerance.
+**Inverse Adding-Doubling (IAD)** is a powerful numerical technique used to determine the intrinsic optical properties of turbid samples—specifically the absorption coefficient ($\mu_a$), the reduced scattering coefficient ($\mu_s'$), and the anisotropy factor ($g$)—from macroscopic measurements of total reflection ($R$) and transmission ($T$). It iteratively solves the inverse problem by calling the **Adding-Doubling (AD)** forward model to predict $R$ and $T$ from candidate parameters until they match the experimental values within a specified tolerance.
 
 The software package typically provides two main executables:
 *   **IAD (Inverse Mode)**: Calculates optical properties ($\mu_a, \mu_s', g$) from measured reflection ($R$) and transmission ($T$).
@@ -127,7 +127,7 @@ We used the inverted parameters to predict $R$ and $T$ back using both methods.
 ## Interpreting the Discrepancy
 The larger error in MOP-MCML predictions stems from:
 1.  **Source-Model Mismatch**: The experimental light source and detector geometry (likely integrating sphere ports) differ from the simplified Gaussian/Point sources used in our MCML configuration.
-2.  **Inverse-Forward Evaluation Gap**: IAD minimizes error essentially by "fitting" the AD model to reliability. feeding those fitted parameters into a different forward model (MCML) naturally exposes geometric and boundary condition differences.
+2.  **Inverse-Forward Evaluation Gap**: IAD minimizes error essentially by fitting the AD model to the experimental data. Feeding those fitted parameters into a different forward model (MCML) naturally exposes geometric and boundary condition differences.
 
 Despite these numerical differences, the error magnitude is comparable to the intrinsic parameter uncertainty in commercial phantoms (often $\sim 40\%$), confirming that MOP-MCML provides physically reasonable estimates within the expected tolerance.
 

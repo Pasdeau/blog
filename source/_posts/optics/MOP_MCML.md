@@ -1,5 +1,5 @@
 ---
-title: "MOP-MCML: Mean Optical Path Monte Carlo Simulator for Multilayer Tissue"
+title: "MOP-MCML: Multilayer Tissue Photon Transport Guide"
 date: 2025-09-09
 comments: true
 lang: en

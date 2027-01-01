@@ -1,5 +1,5 @@
 ---
-title: "Synthetic ECG and PPG Signal Simulation with Noise Artifacts in MATLAB"
+title: "Synthetic ECG and PPG Simulation in MATLAB"
 date: 2025-07-15
 comments: true
 lang: en

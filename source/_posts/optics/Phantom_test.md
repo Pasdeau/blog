@@ -1,5 +1,5 @@
 ---
-title: "Experimental Optical Phantom Validation of MOP-MCML Light Transport Simulations"
+title: "Optical Phantom Validation of MOP-MCML and IAD"
 date: 2025-11-23
 comments: true
 lang: en
@@ -11,7 +11,7 @@ tags:
   - IAD
   - Optical Simulation
   - MOP-MCML
-description: Validating MOP-MCML multilayer light transport simulations against calibrated solid silicone and liquid intralipid optical phantoms via IAD measurements.
+description: "Closed-loop validation of MOP-MCML and IAD using QUELimaging Phantom F04 across 450–2000 nm with normalized trend mapping correction."
 ---
 
 # 1. Introduction
@@ -66,7 +66,7 @@ clang -std=c11 -O3 -ffast-math -mcpu=native -flto \
 ./mop_mcml input.mci
 ```
 
-For MOP-MCML usage, refer to the [MOP-MCML: A User Guide and Technical Introduction](https://www.wenzheng.eu/2025/09/09/optics/MOP_MCML/). For AD usage, refer to [Introduction to Inverse Adding-Doubling (IAD)](https://www.wenzheng.eu/2025/08/23/optics/IAD%20and%20MCML/).
+For MOP-MCML usage, refer to [MOP-MCML: Multilayer Tissue Photon Transport Guide](/2025/09/09/optics/MOP_MCML/). For AD usage, refer to [Inverse Adding-Doubling and MOP-MCML Tissue Optics](/2025/08/23/optics/IAD%20and%20MCML/).
 
 ## 2.2 Validation Metrics
 
@@ -82,7 +82,7 @@ where $X$ can represent Reflectance $R$, Transmittance $T$, or optical parameter
 
 {% asset_img mua_IAD_comparison.png IAD-inverted absorption coefficients vs. factory parameters across three thicknesses %}
 
-{% asset_img musp_IAD_comparison.png IAD-inverted reduced scattering coefficients vs. factory parameters across three thicknesses %}
+{% asset_img mus_IAD_comparison.png IAD-inverted reduced scattering coefficients vs. factory parameters across three thicknesses %}
 
 The IAD inversion results demonstrate that optical parameters retrieved from three different thickness samples are fundamentally consistent, aligning with the theoretical expectation that optical parameters are intrinsic material properties. The deviation between inverted parameters and factory-provided parameters falls within reasonable bounds, proving the internal consistency of factory data.
 
@@ -339,6 +339,6 @@ This study validates the accuracy and reliability of simulation tools like MOP-M
 
 # References
 
-- [MOP-MCML: A User Guide and Technical Introduction](/2025/09/09/optics/MOP_MCML/)
+- [MOP-MCML: Multilayer Tissue Photon Transport Guide](/2025/09/09/optics/MOP_MCML/)
 - IAD Algorithm Original Paper: Scott Prahl, "The Adding-Doubling Method," Applied Optics, 32:559-568 (1993)
 - QUELimaging Phantom F04: [https://shop.quelimaging.com/product/tissue-equivalent-optical-phantoms/](https://shop.quelimaging.com/product/tissue-equivalent-optical-phantoms/)

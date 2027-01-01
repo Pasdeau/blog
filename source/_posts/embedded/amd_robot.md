@@ -1,5 +1,5 @@
 ---
-title: "AMD LeRobot SO-101 Robot Arm Setup, Calibration & Teleoperation Guide"
+title: "AMD LeRobot SO-101 Setup, Calibration, and Teleoperation"
 date: 2025-12-12
 comments: true
 lang: en

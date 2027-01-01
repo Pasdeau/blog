@@ -1,5 +1,5 @@
 ---
-title: "MOP-MCML 3D: Volumetric Cartesian Monte Carlo Optical Path Mapping (CPU & GPU)"
+title: "MOP-MCML 3D: Volumetric Optical Path Mapping"
 date: 2026-03-05
 comments: true
 lang: en
@@ -13,7 +13,7 @@ tags:
 description: 3D extension of MOP-MCML upgrading photon path tracking to a full Cartesian voxel grid for volumetric light-tissue visualization on both CPU and GPU.
 ---
 
-Following [MOP-MCML: A User Guide and Technical Introduction](/2025/09/09/optics/MOP_MCML/) and [MOP-MCML GPU: 175x Faster 2D Simulation](/2025/12/16/optics/mop_mcml_gpu/), we faced a fundamental limitation: **a 2D cylindrical OP map cannot faithfully represent off-axis, asymmetric source-detector geometries**. This post introduces the 3D extension of MOP-MCML, upgrading photon path recording from $(r, z)$ cylindrical to a full $(x, y, z)$ Cartesian grid, enabling complete volumetric visualization.
+Following [MOP-MCML: Multilayer Tissue Photon Transport Guide](/2025/09/09/optics/MOP_MCML/) and [MOP-MCML GPU: 175x Faster CUDA Photon Simulation](/2025/12/16/optics/mop_mcml_gpu/), we faced a fundamental limitation: **a 2D cylindrical OP map cannot faithfully represent off-axis, asymmetric source-detector geometries**. This post introduces the 3D extension of MOP-MCML, upgrading photon path recording from $(r, z)$ cylindrical to a full $(x, y, z)$ Cartesian grid, enabling complete volumetric visualization.
 
 ---
 
@@ -402,6 +402,6 @@ run('look_mop_3d.m')
 
 # Further Reading
 
-- [MOP-MCML: A User Guide and Technical Introduction](/2025/09/09/optics/MOP_MCML/)
-- [MOP-MCML GPU: 175x Faster 2D Simulation](/2025/12/16/optics/mop_mcml_gpu/)
+- [MOP-MCML: Multilayer Tissue Photon Transport Guide](/2025/09/09/optics/MOP_MCML/)
+- [MOP-MCML GPU: 175x Faster CUDA Photon Simulation](/2025/12/16/optics/mop_mcml_gpu/)
 - **Source Code**: [GitHub - Pasdeau/MOP-MCML](https://github.com/Pasdeau/MOP-MCML)
